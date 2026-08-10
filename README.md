@@ -1,32 +1,43 @@
-# 🤖 AI Chatbot
+# 🤖 AI Assistant
 
-A simple conversational AI chatbot built using **Python** and the **Google Gemini API**.
+A general-purpose AI chatbot built with Python, Google Gemini API, and Streamlit.
 
-This project allows users to interact with an AI chatbot through the terminal. The chatbot can answer questions, provide explanations, generate information, and maintain conversation context for follow-up questions.
+The application can answer general questions, maintain conversation context, assist with writing and brainstorming, and retrieve current information using Google Search grounding.
 
----
+## 🌟 Features
 
-## 📌 Project Overview
+- 🤖 General-purpose AI assistant
+- 💬 Interactive chatbot interface
+- 🧠 Conversation context and follow-up questions
+- 🔎 Google Search grounding for current information
+- 📰 Current news and recent events
+- 📈 Current trends and developments
+- 💡 Project ideas and brainstorming
+- ✍️ Writing and content assistance
+- 🗑️ Clear Chat functionality
+- 💡 Suggested questions
+- 🌐 Streamlit web interface
+- 🔐 Secure API key management
+- 📱 Simple and user-friendly interface
 
-The AI Chatbot is a Python-based conversational application that uses Google's Gemini generative AI model.
+## 🛠️ Technologies Used
 
-The chatbot accepts questions from the user and sends them to the Gemini API. The generated response is then displayed in the terminal.
+- Python
+- Google Gemini API
+- Google Search Grounding
+- Streamlit
+- python-dotenv
+- Git
+- GitHub
 
-The chatbot also maintains the conversation context, allowing it to understand follow-up questions.
-
-### Example
+## 📁 Project Structure
 
 ```text
-You: What is mulberry?
-
-Chatbot: Mulberry is a genus of flowering plants...
-
-You: What are its varieties?
-
-Chatbot: The main varieties/species include white,
-red and black mulberry...
-
-You: Which one is important for silkworm rearing?
-
-Chatbot: White mulberry (Morus alba) is particularly
-important for silkworm rearing.
+AI-Chatbot/
+│
+├── app.py
+├── web_app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env
